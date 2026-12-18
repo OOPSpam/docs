@@ -1,14 +1,14 @@
 {
 	"info": {
 		"_postman_id": "422afe44-9793-4a24-aaee-e0d47e083234",
-		"name": "OOPSpam API",
+		"name": "Oopspam API",
 		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
 		"_exporter_id": "14518409",
 		"_collection_link": "https://www.postman.com/onar/workspace/oopspam-workspace/collection/14518409-422afe44-9793-4a24-aaee-e0d47e083234?action=share&source=collection_link&creator=14518409"
 	},
 	"item": [
 		{
-			"name": "Request via OOPSpam Dashboard endpoint",
+			"name": "Request via Oopspam Dashboard endpoint",
 			"request": {
 				"method": "POST",
 				"header": [

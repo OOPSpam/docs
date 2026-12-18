@@ -1,5 +1,5 @@
 ---
-title: Spam Detection API Reference | oopspam
+title: Spam Detection API Reference | Oopspam
 
 language_tabs: # must be one of https://git.io/vQNgJ
   - shell
@@ -14,9 +14,9 @@ language_tabs: # must be one of https://git.io/vQNgJ
 toc_footers:
   - <a href='https://app.oopspam.com'>Get your API Key via Dashboard</a>
   - <a href='https://rapidapi.com/oopspam/api/oopspam-spam-filter/'>Get your API Key via RapidAPI</a>
-  - <a href='https://help.oopspam.com/'>oopspam Help Center</a>
+  - <a href='https://help.oopspam.com/'>Oopspam Help Center</a>
   - <hr/> 
-  - <a href='https://www.oopspam.com/'>⬅ Back to oopspam</a>
+  - <a href='https://www.oopspam.com/'>⬅ Back to Oopspam</a>
 
 includes:
   - errors
@@ -34,17 +34,17 @@ description: "Spam detection API reference: check form messages, IPs and emails 
 
 > BASE URLs
 
-> oopspam: <a href="https://api.oopspam.com/v1">https://api.oopspam.com/v1</a>
+> Oopspam: <a href="https://api.oopspam.com/v1">https://api.oopspam.com/v1</a>
 
 > RapidAPI Marketplace: <a href="https://oopspam.p.rapidapi.com/v1">https://oopspam.p.rapidapi.com/v1</a>
 
-Welcome to the [oopspam spam detection API](https://www.oopspam.com/spam-detection-api)! New here? The [API overview](https://www.oopspam.com/spam-detection-api) covers what it checks and pricing.
+Welcome to the [Oopspam spam detection API](https://www.oopspam.com/spam-detection-api)! New here? The [API overview](https://www.oopspam.com/spam-detection-api) covers what it checks and pricing.
 
-oopspam API is a privacy-first and highly accurate anti-spam filter.
+Oopspam API is a privacy-first and highly accurate anti-spam filter.
 
 <aside>
 <div  class="success">
-👉 Are you looking for a WordPress plugin? <a href="https://wordpress.org/plugins/oopspam-anti-spam/">Check out oopspam in the WordPress Plugin Directory</a>
+👉 Are you looking for a WordPress plugin? <a href="https://wordpress.org/plugins/oopspam-anti-spam/">Check out Oopspam in the WordPress Plugin Directory</a>
 </div>
 </aside>
 
@@ -98,9 +98,9 @@ Submit messages to the API and it will generate a spam ```Score``` with a detail
 }
 ```
 
-![oopspam API request and response example](https://www.oopspam.com/assets/TestGraphic.png)
+![Oopspam API request and response example](https://www.oopspam.com/assets/TestGraphic.png)
 
-You can test the API directly in your browser with your data on the [oopspam Dashboard](https://app.oopspam.com/#test-with-your-data) or [the RapidAPI Marketplace](https://rapidapi.com/oopspam/api/oopspam-spam-filter).
+You can test the API directly in your browser with your data on the [Oopspam Dashboard](https://app.oopspam.com/#test-with-your-data) or [the RapidAPI Marketplace](https://rapidapi.com/oopspam/api/oopspam-spam-filter).
 
 
 [![Run in Postman](https://run.pstmn.io/button.svg)](https://god.gw.postman.com/run-collection/14518409-422afe44-9793-4a24-aaee-e0d47e083234?action=collection%2Ffork&source=rip_markdown&collection-url=entityId%3D14518409-422afe44-9793-4a24-aaee-e0d47e083234%26entityType%3Dcollection%26workspaceId%3D73b5fac9-5b29-4680-9bb8-47a1a4768457)
@@ -119,16 +119,16 @@ If you have a question about our API just start a conversation with us using the
 
 ## 🔑 Authentication
 
-The oopspam API uses API keys to identify and authorize calls. You can register for a new API key in two ways:
+The Oopspam API uses API keys to identify and authorize calls. You can register for a new API key in two ways:
 
 1. **Recommended** [Directly on our dashboard](https://app.oopspam.com/Identity/Account/Register)
-2. [oopspam on RapidAPI marketplace](https://rapidapi.com/oopspam/api/oopspam-spam-filter/)
+2. [Oopspam on RapidAPI marketplace](https://rapidapi.com/oopspam/api/oopspam-spam-filter/)
 
 The account on RapidAPI and on our Dashboard are dissociated. Each of these registration methods has its own base URL and API-KEY. You must therefore adapt your scripts according to your subscription by adapting the URL and your API KEY.
 
-The oopspam API expects the API key to be included in all API requests to the server in a header that looks like this:
+The Oopspam API expects the API key to be included in all API requests to the server in a header that looks like this:
 
-- For oopspam Dashboard endpoint: ```X-Api-Key: API_KEY```
+- For Oopspam Dashboard endpoint: ```X-Api-Key: API_KEY```
 - For RapidAPI endpoint: ```X-Rapidapi-Key: API_KEY```
 
 
@@ -152,7 +152,7 @@ Check out [Using the API via Dashboard](#using-the-api-via-dashboard) and [Using
 
 The base URL : `https://api.oopspam.com/v1`
 
-If you have chosen to subscribe directly on our site, you will have the [oopspam Dashboard](https://app.oopspam.com/Identity/Account/Register) at your disposal.
+If you have chosen to subscribe directly on our site, you will have the [Oopspam Dashboard](https://app.oopspam.com/Identity/Account/Register) at your disposal.
 
 It allows you to
 
@@ -168,8 +168,8 @@ It allows you to
 </div>
 </aside>
 
-![oopspam Dashboard](images/screenshots/sc1.png)
-![oopspam Dashboard](images/screenshots/sc3.png)
+![Oopspam Dashboard](images/screenshots/sc1.png)
+![Oopspam Dashboard](images/screenshots/sc3.png)
 
 ### Using the API via RapidAPI
 
@@ -213,10 +213,10 @@ You can find your API KEY under 'Security' tab.
 
 ## 🚦 Rate Limiting
 
-oopspam API uses sliding window algorithm for rate limiting. 
+Oopspam API uses sliding window algorithm for rate limiting. 
 
 
-> Headers via oopspam endpoint
+> Headers via Oopspam endpoint
 
 ```sass
 X-RateLimit-Limit: 1000
@@ -245,7 +245,7 @@ If you exceed this limit, your application will not be able to make any more req
 <aside>
 <div class="notice">
 ℹ️ <strong>How Do I See My Current Usage?</strong>
-<p>Besides the above headers, you can see your API usage via RapidAPI Developer dashboard and oopspam Dashboard according to your subscription.</p>
+<p>Besides the above headers, you can see your API usage via RapidAPI Developer dashboard and Oopspam Dashboard according to your subscription.</p>
 </div>
 </aside>
 
@@ -593,7 +593,7 @@ try {
 }
 ```
 
-> Note that oopspam API tries to return the result as soon as one of the analyses detects spam. Hence some fields may not appear in the response body. Say ```senderIP``` is blocked then it will return following response without doing other analyses:
+> Note that Oopspam API tries to return the result as soon as one of the analyses detects spam. Hence some fields may not appear in the response body. Say ```senderIP``` is blocked then it will return following response without doing other analyses:
 
 ```json
 {
@@ -616,9 +616,9 @@ The endpoint analyses given parameters and returns overall spam score (```Score`
 <aside>
 <div  class="success">
 👉 <strong>Reminder - the base URLs</strong>
-<p>You can consume oopspam API via RapidAPI Marketplace or directly through our dashboard. The base URL varies depending on which platform you are using. Here are the endpoints:</p>
+<p>You can consume Oopspam API via RapidAPI Marketplace or directly through our dashboard. The base URL varies depending on which platform you are using. Here are the endpoints:</p>
 <ul>
-<li>oopspam: <code>https://api.oopspam.com/v1</code></li>
+<li>Oopspam: <code>https://api.oopspam.com/v1</code></li>
 <li>RapidAPI: <code>https://oopspam.p.rapidapi.com/v1</code></li>
 </ul>
 </div>
@@ -698,11 +698,11 @@ font-weight: bold;">default:true</small></td>
 padding-right: 5px;
 padding-left: 5px;
 font-weight: bold;">default:false</small></td>
-                      <td><strong>boolean (optional)</strong> Allows you to view logs in the oopspam Dashboard. No logs are kept by default. Enable logs by setting this to <code>true</code> and including the <code>source</code> parameter with a unique identifier.</td>
+                      <td><strong>boolean (optional)</strong> Allows you to view logs in the Oopspam Dashboard. No logs are kept by default. Enable logs by setting this to <code>true</code> and including the <code>source</code> parameter with a unique identifier.</td>
                   </tr>
                    <tr>
                       <td><code>source</code></td>
-                      <td><strong>string (optional)</strong> A unique identifier for your application or website (e.g., "example.com"). Required when <code>logIt</code> is set to <code>true</code> to enable logging in the oopspam Dashboard.</td>
+                      <td><strong>string (optional)</strong> A unique identifier for your application or website (e.g., "example.com"). Required when <code>logIt</code> is set to <code>true</code> to enable logging in the Oopspam Dashboard.</td>
                   </tr>
                    <tr>
                       <td><code>urlFriendly</code> <small style="background-color: #fbcf50;border-radius: 1em;
@@ -1007,7 +1007,7 @@ font-weight: bold;">default:false</small></td>
 
 ### Report
 
-You can use this endpoint to report any false positives and false negatives to us. All the submissions will be available on [oopspam Dashboard](https://app.oopspam.com/) under the Reported page. The status of each report will either be <span style="color:green">Solved</span> or <span style="color:orange">Pending</span>. The system (or human intervention if necessary) will then analyze them and improve the detection for your use case. Every processed submission will be marked as <span style="color:green">Solved</span>.
+You can use this endpoint to report any false positives and false negatives to us. All the submissions will be available on [Oopspam Dashboard](https://app.oopspam.com/) under the Reported page. The status of each report will either be <span style="color:green">Solved</span> or <span style="color:orange">Pending</span>. The system (or human intervention if necessary) will then analyze them and improve the detection for your use case. Every processed submission will be marked as <span style="color:green">Solved</span>.
 
 #### HTTP Request
 
@@ -1056,7 +1056,7 @@ The request body is identical to [/spamdetection](#spam-detection) endpoint. The
 
 Here is an example listing on the dashboard:
 
-![oopspam Dashboard Reported page](images/screenshots/sc_reported.png)
+![Oopspam Dashboard Reported page](images/screenshots/sc_reported.png)
 
 ### Domain Reputation
 
@@ -1066,11 +1066,11 @@ Note: The list of providers may be updated periodically to ensure comprehensive 
 
 <aside>
 <div  class="success">
-👉 If you want to periodically check your domains for their reputation and get an email alert when they are blocked, use <a href="https://www.oopspam.com/blog/domain-reputation">the Domain Watch</a> feature on <a href="https://app.oopspam.com/DomainWatcher">the oopspam Dashboard</a>. This tool allows you to set up automatic monitoring and receive timely notifications about any changes in your domains' status.
+👉 If you want to periodically check your domains for their reputation and get an email alert when they are blocked, use <a href="https://www.oopspam.com/blog/domain-reputation">the Domain Watch</a> feature on <a href="https://app.oopspam.com/DomainWatcher">the Oopspam Dashboard</a>. This tool allows you to set up automatic monitoring and receive timely notifications about any changes in your domains' status.
 </div>
 </aside>
 
-![Domain Reputation Watch by oopspam](https://www.oopspam.com/blog/assets/posts/do-watch/do-watch-screenshot.png)
+![Domain Reputation Watch by Oopspam](https://www.oopspam.com/blog/assets/posts/do-watch/do-watch-screenshot.png)
 
 > Example request
 

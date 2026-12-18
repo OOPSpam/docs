@@ -1,6 +1,6 @@
 ## 🚨 Errors
 
-The oopspam API uses the following error codes:
+The Oopspam API uses the following error codes:
 
 Error Code | Meaning
 ---------- | -------
